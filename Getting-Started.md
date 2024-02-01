@@ -1,6 +1,4 @@
-# Getting Started
-
-This section guides you through the initial setup and running of UMBCL_InfluxDB.
+This section guides you through the initial setup and running of UMBCL-InfluxDB.
 
 ## Prerequisites
 
@@ -10,6 +8,6 @@ This section guides you through the initial setup and running of UMBCL_InfluxDB.
 
 ## Installation
 
-Clone the UMBCL_InfluxDB repository.
+Clone the UMBCL-InfluxDB repository.
 Navigate to the project directory.
 Follow the setup instructions in the Installation Guide.
