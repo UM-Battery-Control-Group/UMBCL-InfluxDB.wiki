@@ -1,6 +1,9 @@
 ## Prepare Your Environment
 * **Set up ROSA**: Ensure you have a ROSA cluster set up and ready to use. If you haven't already done so, follow the ROSA documentation to create a cluster.
 * **Access to OpenShift CLI**: Ensure you have the OpenShift CLI (oc) installed on your local machine to interact with your ROSA cluster.
+* **Login**: Using CLI: _**oc login --token=your_token --server=your_url**_
+* **Get Project**: Using CLI: _**oc project battery-control-lab-data**_
+
 
 ## Deploy InfluxDB on ROSA
 * **Create InfluxDB Deployment and Service**: Write YAML manifests for deploying InfluxDB. You'll need a Deployment to run InfluxDB and a Service to expose it internally within your ROSA cluster. Check the yaml files in deployment/kubernetes folder.
