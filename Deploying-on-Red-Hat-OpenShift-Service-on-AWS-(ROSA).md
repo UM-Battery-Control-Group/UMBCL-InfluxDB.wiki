@@ -12,7 +12,7 @@
 
 ### Create an OpenShift Route
 * **Identify the Service Name**: Ensure you have a Service set up for InfluxDB that targets the pods running InfluxDB on the correct port (usually 8086).
-* **Create the Route**: You can create a Route using the OpenShift CLI (oc) or through the OpenShift web console. Using CLI: **_oc create route edge --service=influxdb-service-name --port=8086 --insecure-policy=Redirect_**. Replace <influxdb-service-name> with the name of your InfluxDB service. This command creates an edge-terminated TLS route, which automatically redirects HTTP traffic to HTTPS, enhancing security.
+* **Expose the Route**: You can expose a Route using the OpenShift CLI (oc) or through the OpenShift web console. Using CLI: **_oc expose svc/influxdb --port=8086 --name=influxdb-external_**.
 * **Retrieve the Exposed URL**: After the route is created, you need to retrieve the publicly accessible URL. Using CLI: **_oc get route influxdb-route-name_**. This command will display the URL under the HOST/PORT column.
 
 ## Update the INFLUXDB_URL in Application
