@@ -6,6 +6,7 @@
 
 
 ## Deploy InfluxDB on ROSA
+* **Setup Docker Hub account with OC: Use the CLI: _**oc create secret docker-registry my-docker-registry --docker-server=docker.io --docker-username=your-username --docker-password=your-password --docker-email=your-email**_
 * **Create InfluxDB Deployment and Service**: Write YAML manifests for deploying InfluxDB. You'll need a Deployment to run InfluxDB and a Service to expose it internally within your ROSA cluster. Check the yaml files in deployment/kubernetes folder.
 * **Expose InfluxDB externally**: Create an OpenShift Route or use an Ingress to expose the InfluxDB Service. Ensure secure access via HTTPS.
 
